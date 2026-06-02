@@ -1,0 +1,35 @@
+#include <stdio.h>
+#include <string.h>
+
+struct Weather {
+    char city[30];
+    float temperature;
+    int humidity;
+    char condition[20];
+};
+
+int main() {
+    struct Weather w;
+
+    printf("===== Weather App =====\n");
+
+    printf("Enter City Name: ");
+    scanf("%s", w.city);
+
+    printf("Enter Temperature (°C): ");
+    scanf("%f", &w.temperature);
+
+    printf("Enter Humidity (%%): ");
+    scanf("%d", &w.humidity);
+
+    printf("Enter Weather Condition: ");
+    scanf("%s", w.condition);
+
+    printf("\n===== Weather Report =====\n");
+    printf("City        : %s\n", w.city);
+    printf("Temperature : %.1f °C\n", w.temperature);
+    printf("Humidity    : %d %%\n", w.humidity);
+    printf("Condition   : %s\n", w.condition);
+
+    return 0;
+}
